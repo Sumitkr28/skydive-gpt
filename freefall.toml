@@ -1,3 +1,0 @@
-# Skydive GPT (Freefall 0.3.0, Windows preview). The key is in .env, never here.
-provider = "gemini:gemini-3.1-flash-lite"   # planner: Gemini, the key in .env
-decider = "local"                           # quick yes/no checks offline: no extra API calls
